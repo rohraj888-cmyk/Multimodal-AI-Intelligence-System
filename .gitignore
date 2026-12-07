@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+uploads/*
+models/*
+*.pt
+*.pth
+*.bin
+*.safetensors
